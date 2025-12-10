@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="11Feladat/11Feladat.csproj" />
+  <Project Path="12Feladat/12Feladat.csproj" />
+  <Project Path="1Feladat/1Feladat.csproj" />
+  <Project Path="2Feladat/2Feladat.csproj" />
+  <Project Path="3Feladat/3Feladat.csproj" />
+  <Project Path="7Feladat/7Feladat.csproj" />
+  <Project Path="Akasztofa/Akasztofa.csproj" />
+  <Project Path="Osszead/Osszead.csproj" />
+</Solution>
